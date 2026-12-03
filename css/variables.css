@@ -1,0 +1,9 @@
+/* Paleta da Lindaci: vinho e bege das artes do Instagram */
+:root {
+  --brand: #6e2a3c; --brand-strong: #59202f; --brand-deep: #401721; --gold: #f0dcc8; --accent: #c48a6a; --wine: #280d14; --wine-deep: #1b080d;
+  --bg-1: #fcf9f7; --bg-2: #f6efea; --bg-3: #ecdfd6; --bg-4: #59202f; --bg-5: #4a1b27; --bg-6: #401721; --bg-7: #2e1018;
+  --text: #2a1d1f; --text-muted: #5d4b4d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #efdcdc; --line: #efe4de;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
